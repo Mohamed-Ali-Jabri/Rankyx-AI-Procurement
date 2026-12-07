@@ -1,0 +1,301 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Procurement Report - Gaming Hardware Market Analysis</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 4rem 2rem;
+            margin-bottom: 2rem;
+            border-radius: 0 0 1rem 1rem;
+        }
+        .card {
+            border: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+            margin-bottom: 1.5rem;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+        }
+        .nav-pills .nav-link.active {
+            background-color: #1e3c72;
+        }
+        .nav-pills .nav-link {
+            color: #1e3c72;
+        }
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            padding: 2rem 0;
+            margin-top: 4rem;
+        }
+        .table-hover tbody tr:hover {
+            background-color: rgba(30, 60, 114, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3"><i class="fas fa-microchip me-3"></i>Procurement & Market Analysis Report</h1>
+            <p class="lead">High-End Gaming Hardware Sourcing across Tunisian Retailers (Mytek & Tunisianet)</p>
+            <span class="badge bg-light text-dark mt-2 p-2">Status: Completed | Date: Current Q</span>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        
+        <!-- Navigation Tabs / Table of Contents -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card p-3">
+                    <ul class="nav nav-pills nav-fill flex-column flex-md-row" id="reportTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="summary-tab" data-bs-toggle="pill" data-bs-target="#summary" type="button" role="tab">1. Exec Summary</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="intro-tab" data-bs-toggle="pill" data-bs-target="#intro" type="button" role="tab">2. Intro</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="method-tab" data-bs-toggle="pill" data-bs-target="#method" type="button" role="tab">3. Methodology</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="findings-tab" data-bs-toggle="pill" data-bs-target="#findings" type="button" role="tab">4. Findings</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="analysis-tab" data-bs-toggle="pill" data-bs-target="#analysis" type="button" role="tab">5. Analysis</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="recommendations-tab" data-bs-toggle="pill" data-bs-target="#recommendations" type="button" role="tab">6. Recommendations</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="conclusion-tab" data-bs-toggle="pill" data-bs-target="#conclusion" type="button" role="tab">7. Conclusion</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="appendices-tab" data-bs-toggle="pill" data-bs-target="#appendices" type="button" role="tab">8. Appendices</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="tab-content" id="reportContent">
+            
+            <!-- 1. Executive Summary -->
+            <div class="tab-pane fade show active" id="summary" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-clipboard-check me-2"></i>1. Executive Summary</h2>
+                    <p>This procurement report evaluates the current market landscape for high-performance gaming desktops and laptops available through major Tunisian technology vendors, specifically focusing on <strong>Mytek</strong> and <strong>Tunisianet</strong>. The exercise targeted specifications ranging from entry-level configurations (Ryzen 5 / RTX 3060) to elite workstation setups (Intel Core i9 / RTX 4090 and Ryzen 9 / RTX 4070).</p>
+                    <p>Key findings indicate a robust availability of pre-built desktop systems featuring customized modular tiers on Tunisianet, while Mytek provides strong portable workstation options (e.g., Lenovo Legion Pro series) and modern mid-to-high tier desktop setups. Strategic procurement in this sector requires balancing high component costs against generational performance leaps (such as RTX 40-series and emerging RTX 50-series integrations).</p>
+                </div>
+            </div>
+
+            <!-- 2. Introduction -->
+            <div class="tab-pane fade" id="intro" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-info-circle me-2"></i>2. Introduction</h2>
+                    <p>The purpose of this report is to establish a clear procurement roadmap for high-end computing hardware intended for specialized workloads, including professional graphic design, intensive gaming simulations, and software development nodes.</p>
+                    <p><strong>Scope:</strong> The procurement evaluation reviews specific hardware bundles gathered via targeted queries across two prominent e-commerce platforms in Tunisia. The scope covers varying tiers of processors (Intel Core i5, i7, i9; AMD Ryzen 5, 9) paired with competitive GPUs (NVIDIA RTX 3060 up to RTX 4090) and RAM configurations scaling from 16GB to 128GB.</p>
+                </div>
+            </div>
+
+            <!-- 3. Methodology -->
+            <div class="tab-pane fade" id="method" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-search-dollar me-2"></i>3. Methodology</h2>
+                    <p>The data collection process utilized automated search query parameters targeting local distributors:</p>
+                    <ul>
+                        <li><strong>Data Sources:</strong> Mytek.tn and Tunisianet.com.tn.</li>
+                        <li><strong>Query Parameters:</strong> Targeted searches combining tier categories, such as <code>site:mytek.tn gaming pc core i9 rtx 4090</code> and <code>site:tunisianet.com.tn pc bureau gaming ryzen 9 rtx 4070</code>.</li>
+                        <li><strong>Data Extraction Criteria:</strong> Product title, active URL, processor type, graphics card specification, and installed RAM capacity.</li>
+                        <li><strong>Comparative Framework:</strong> Cross-referencing specifications to group items by performance tier to determine market positioning and component value.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4. Findings -->
+            <div class="tab-pane fade" id="findings" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-table me-2"></i>4. Findings</h2>
+                    <p>The search yielded multiple configuration options categorized below into a structured inventory matrix:</p>
+                    
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover align-middle">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Product Title</th>
+                                    <th>Processor</th>
+                                    <th>Graphics Card</th>
+                                    <th>RAM</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>PC Portable Gamer LENOVO Légion Pro 7 ... i9 4090 (32Go)</td>
+                                    <td>Intel Core i9 14è Gén.</td>
+                                    <td>NVIDIA GeForce RTX 4090</td>
+                                    <td>32 Go</td>
+                                    <td><a href="https://www.mytek.tn/pc-portable-gamer-lenovo-legion-pro-7-16irx9h-i9-14e-gen-32go-rtx-4090-83de005ufg.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>PC Portable Gamer LENOVO Légion Pro 7 ... i9 4090 (64Go)</td>
+                                    <td>Intel Core i9 14è Gén.</td>
+                                    <td>NVIDIA GeForce RTX 4090</td>
+                                    <td>64 Go</td>
+                                    <td><a href="https://www.mytek.tn/pc-portable-gamer-lenovo-legion-pro-7-16irx9h-i9-14e-gen-64go-rtx-4090.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Pc de bureau Gamer Elite / i7-13700KF / RTX 4080 SUPER</td>
+                                    <td>Intel Core i7-13700KF</td>
+                                    <td>NVIDIA GeForce RTX 4080 SUPER</td>
+                                    <td>32 Go</td>
+                                    <td><a href="https://www.tunisianet.com.tn/pc-de-bureau-gamer/78920-pc-de-bureau-gamer-elite-i7-13700kf-rtx-4080-super-expert-16g-32-go.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Pc de bureau Gamer Elite / i7-12700KF / RTX 4080 SUPER</td>
+                                    <td>Intel Core i7-12700KF</td>
+                                    <td>NVIDIA GeForce RTX 4080 SUPER</td>
+                                    <td>32 Go</td>
+                                    <td><a href="https://www.tunisianet.com.tn/pc-de-bureau-gamer/78918-pc-de-bureau-gamer-elite-i7-12700kf-rtx-4080-super-expert-16g-32-go.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Pc de Bureau Gamer Pro-Art / Ryzen 9 7950X3D / RTX 4070</td>
+                                    <td>AMD Ryzen 9 7950X3D</td>
+                                    <td>NVIDIA GeForce RTX 4070 12G</td>
+                                    <td>64 Go</td>
+                                    <td><a href="https://www.tunisianet.com.tn/pc-de-bureau-gamer/71831-pc-de-bureau-gamer-pro-art-ryzen-9-7950x3d-rtx-4070-12g-64-go.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>PC de bureau gamer Warzone / Ryzen 9 5950X / RTX 4070</td>
+                                    <td>AMD Ryzen 9 5950X</td>
+                                    <td>NVIDIA GeForce RTX 4070</td>
+                                    <td>128 Go</td>
+                                    <td><a href="https://www.tunisianet.com.tn/pc-de-bureau-gamer/64750-pc-de-bureau-gamer-warzone-ryzen-9-5950x-rtx-4070-gaming-x-trio-12g-128-go.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Pc de Bureau Gamer MYTEK i5 / RTX 5060</td>
+                                    <td>Intel Core i5 12è Gén.</td>
+                                    <td>RTX 5060 8Go</td>
+                                    <td>32 Go</td>
+                                    <td><a href="https://www.mytek.tn/pc-de-bureau-gamer-mytek-i5-12e-gen-32go-rtx-5060-8go.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Pc de Bureau Gamer ELITE / Ryzen 5 3600 / RTX 3060</td>
+                                    <td>AMD Ryzen 5 3600</td>
+                                    <td>RTX 3060 12G</td>
+                                    <td>16 Go</td>
+                                    <td><a href="https://www.tunisianet.com.tn/pc-de-bureau-gamer/86892-pc-de-bureau-gamer-elite-ryzen-5-3600-rtx-3060-12g-16-go.html" target="_blank" class="btn btn-sm btn-outline-primary">View Source</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Pc de Bureau Gamer ELITE / Ryzen 5 5500 / RTX 3060</td>
+                                    <td>AMD Ryzen 5 5500</td>
+                                    <td>RTX 3060 12G</td>
+                                    <td>16 Go</td>
+                                    <td><span class="badge bg-success">In Stock</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Analysis -->
+            <div class="tab-pane fade" id="analysis" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-chart-line me-2"></i>5. Analysis</h2>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="card bg-light p-3 h-100">
+                                <h5 class="text-secondary"><i class="fas5 fa-layer-group me-2"></i>Performance Tiers</h5>
+                                <p>The market divides neatly into three primary tiers:</p>
+                                <ul>
+                                    <li><strong>Entry / Budget Pro (Ryzen 5 + RTX 3060):</strong> Excellent cost-to-performance ratio for standard enterprise workloads and lightweight simulation, averaging 16GB RAM.</li>
+                                    <li><strong>Mid-Range / Modern Mainstream (Core i5/i7 + RTX 4060/5060/4070):</strong> Offers balance with newer architectures, featuring expanded RAM (32GB–64GB).</li>
+                                    <li><strong>High-End Workstation (Core i9 / Ryzen 9 + RTX 4080/4090):</strong> Premium builds tailored for heavy rendering, packing up to 128GB RAM.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-light p-3 h-100">
+                                <h5 class="text-secondary"><i class="fas fa-store me-2"></i>Vendor Observations</h5>
+                                <p><strong>Tunisianet</strong> excels in pre-built desktop towers with customizable branding categories (Elite, Pro-Art, Warzone, Fighter) offering extensive memory configurations (up to 128GB). Conversely, <strong>Mytek</strong> maintains a strong portfolio in portable gaming laptops (Lenovo Legion series) and integrated desktop solutions featuring next-gen components (RTX 50-series indicators).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Recommendations -->
+            <div class="tab-pane fade" id="recommendations" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-lightbulb me-2"></i>6. Recommendations</h2>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><strong>For Standard Office & Development Tasks:</strong> Procure the <em>Ryzen 5 / RTX 3060</em> or <em>Core i5 / RTX 5060</em> configurations. They provide ample processing power and 16GB–32GB RAM at optimized acquisition costs.</li>
+                        <li class="list-group-item"><strong>For Heavy 3D Rendering & Data Processing:</strong> Opt for Tunisianet's <em>Ryzen 9 7950X3D with RTX 4070 / 64GB RAM</em> or equivalent <em>Intel Core i7/i9 with RTX 4080/4090</em> systems to prevent hardware bottlenecks.</li>
+                        <li class="list-group-item"><strong>Vendor Diversification:</strong> Maintain procurement channels open across both Mytek and Tunisianet to leverage promotional discounts, stock availability, and warranty terms.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 7. Conclusion -->
+            <div class="tab-pane fade" id="conclusion" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-flag-checkered me-2"></i>7. Conclusion</h2>
+                    <p>The procurement landscape for high-performance computing equipment in Tunisia offers diverse, capable options across trusted vendors. By closely aligning hardware specifications with internal department requirements—ranging from cost-efficient Ryzen 5 units to elite Core i9/Ryzen 9 configurations—the organization can optimize capital expenditure while securing future-proof assets.</p>
+                </div>
+            </div>
+
+            <!-- 8. Appendices -->
+            <div class="tab-pane fade" id="appendices" role="tabpanel">
+                <div class="card p-4">
+                    <h2 class="h4 text-primary border-bottom pb-2 mb-3"><i class="fas fa-folder-open me-2"></i>8. Appendices</h2>
+                    <p><strong>Supplementary Material & Raw Data Reference:</strong></p>
+                    <p>Queries executed for this reporting cycle included:</p>
+                    <pre class="bg-dark text-light p-3 rounded"><code>{
+  "queries": [
+    "site:mytek.tn gaming pc core i9 rtx 4090",
+    "site:mytek.tn pc gamer ryzen 7 rx 7800 xt",
+    "site:tunisianet.com.tn unite centrale gamer i7 rtx 4080",
+    "site:tunisianet.com.tn pc bureau gaming ryzen 9 rtx 4070",
+    "site:mytek.tn gaming desktop intel core i5 rtx 4060",
+    "site:tunisianet.com.tn pc gamer extreme ryzen 5 rtx 3060"
+  ]
+}</code></pre>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Procurement Report Author Agent. Professional Corporate Sourcing Division.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+```

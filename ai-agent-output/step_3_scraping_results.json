@@ -1,0 +1,76 @@
+```json
+{
+  "products": [
+    {
+      "title": "PC Portable Gamer LENOVO Légion Pro 7 16irx9h i9 14è Gén 32Go RTX 4090",
+      "url": "https://www.mytek.tn/pc-portable-gamer-lenovo-legion-pro-7-16irx9h-i9-14e-gen-32go-rtx-4090-83de005ufg.html",
+      "processor": "Intel Core i9 14è Génération",
+      "graphics_card": "NVIDIA GeForce RTX 4090",
+      "ram": "32 Go"
+    },
+    {
+      "title": "PC Portable Gamer LENOVO Légion Pro 7 16IRX9H i9 14è Gén 64Go RTX 4090",
+      "url": "https://www.mytek.tn/pc-portable-gamer-lenovo-legion-pro-7-16irx9h-i9-14e-gen-64go-rtx-4090.html",
+      "processor": "Intel Core i9 14è Génération",
+      "graphics_card": "NVIDIA GeForce RTX 4090",
+      "ram": "64 Go"
+    },
+    {
+      "title": "PC Portable Gamer LENOVO Légion Pro 7 16IRX9H i9 14è Gén 32Go RTX 4090",
+      "url": "https://www.mytek.tn/pc-portable-gamer-lenovo-legion-pro-7-16irx9h-i9-14e-gen-32go-rtx-4090.html",
+      "processor": "Intel Core i9 14è Génération",
+      "graphics_card": "NVIDIA GeForce RTX 4090",
+      "ram": "32 Go"
+    },
+    {
+      "title": "Pc de bureau Gamer Elite / i7-13700KF / RTX 4080 SUPER EXPERT 16G / 32 Go",
+      "url": "https://www.tunisianet.com.tn/pc-de-bureau-gamer/78920-pc-de-bureau-gamer-elite-i7-13700kf-rtx-4080-super-expert-16g-32-go.html",
+      "processor": "Intel Core i7-13700KF",
+      "graphics_card": "NVIDIA GeForce RTX 4080 SUPER",
+      "ram": "32 Go"
+    },
+    {
+      "title": "Pc de bureau Gamer Elite / i7-12700KF / RTX 4080 SUPER EXPERT 16G / 32 Go",
+      "url": "https://www.tunisianet.com.tn/pc-de-bureau-gamer/78918-pc-de-bureau-gamer-elite-i7-12700kf-rtx-4080-super-expert-16g-32-go.html",
+      "processor": "Intel Core i7-12700KF",
+      "graphics_card": "NVIDIA GeForce RTX 4080 SUPER",
+      "ram": "32 Go"
+    },
+    {
+      "title": "Pc de Bureau Gamer Pro-Art / Ryzen 9 7950X3D / RTX 4070 12G / 64 Go",
+      "url": "https://www.tunisianet.com.tn/pc-de-bureau-gamer/71831-pc-de-bureau-gamer-pro-art-ryzen-9-7950x3d-rtx-4070-12g-64-go.html",
+      "processor": "AMD Ryzen 9 7950X3D",
+      "graphics_card": "NVIDIA GeForce RTX 4070 12G",
+      "ram": "64 Go"
+    },
+    {
+      "title": "PC de bureau gamer Warzone / Ryzen 9 5950X / RTX 4070 GAMING X TRIO 12G / 128 Go",
+      "url": "https://www.tunisianet.com.tn/pc-de-bureau-gamer/64750-pc-de-bureau-gamer-warzone-ryzen-9-5950x-rtx-4070-gaming-x-trio-12g-128-go.html",
+      "processor": "AMD Ryzen 9 5950X",
+      "graphics_card": "NVIDIA GeForce RTX 4070",
+      "ram": "128 Go"
+    },
+    {
+      "title": "Pc de Bureau Gamer MYTEK i5 12è Gén 32Go RTX 5060 8Go",
+      "url": "https://www.mytek.tn/pc-de-bureau-gamer-mytek-i5-12e-gen-32go-rtx-5060-8go.html",
+      "processor": "Intel Core i5 12è Génération",
+      "graphics_card": "RTX 5060 8Go",
+      "ram": "32 Go"
+    },
+    {
+      "title": "Pc de Bureau Gamer ELITE / Ryzen 5 3600 / RTX 3060 12G / 16 Go",
+      "url": "https://www.tunisianet.com.tn/pc-de-bureau-gamer/86892-pc-de-bureau-gamer-elite-ryzen-5-3600-rtx-3060-12g-16-go.html",
+      "processor": "AMD Ryzen 5 3600",
+      "graphics_card": "RTX 3060 12G",
+      "ram": "16 Go"
+    },
+    {
+      "title": "Pc de Bureau Gamer ELITE / Ryzen 5 5500 / RTX 3060 12G / 16 Go",
+      "url": "https://www.tunisianet.com.tn/pc-de-bureau-gamer/77475-pc-de-bureau-gamer-elite-ryzen-5-5500-rtx-3060-12g-16-go.html",
+      "processor": "AMD Ryzen 5 5500",
+      "graphics_card": "RTX 3060 12G",
+      "ram": "16 Go"
+    }
+  ]
+}
+```
